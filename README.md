@@ -112,9 +112,6 @@ The contact form uses a placeholder implementation. You can integrate it with:
 - Smooth page transitions
 - Micro-interactions for better UX
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## 📞 Contact
 
